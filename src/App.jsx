@@ -12,7 +12,7 @@ import Header from './components/Header';
 import Footer from './components/Footer';
 import ContactModal from './components/ContactModal';
 import ProjectDetailModal from './components/ProjectDetailModal';
-import { AI_PILLARS, CREDENTIALS, PROFILE, PROJECTS } from './data/portfolioData';
+import { AI_INTERESTS, AI_PILLARS, PROFILE, PROJECTS } from './data/portfolioData';
 
 const fadeUp = {
   hidden: { opacity: 0, y: 18 },
@@ -74,9 +74,9 @@ export default function App() {
                 custom={0.14}
                 className="mt-7 font-display text-5xl sm:text-7xl lg:text-[5.25rem] font-bold leading-[1.03] tracking-tight text-ink-950"
               >
-                Designing{' '}
+                Building{' '}
                 <span className="italic font-semibold text-lime-700 underline decoration-lime-400/70 decoration-[3px] underline-offset-8">
-                  Intelligent
+                  Strong Foundations
                 </span>{' '}
                 Systems with Clarity &amp; Grace.
               </motion.h1>
@@ -117,7 +117,7 @@ export default function App() {
               </motion.div>
             </div>
 
-            {/* Academic Highlights Strip */}
+            {/* Profile highlights */}
             <motion.div
               initial="hidden"
               animate="visible"
@@ -245,15 +245,15 @@ export default function App() {
                   02 / Selected Work
                 </p>
                 <h2 className="mt-3 font-display text-4xl sm:text-5xl font-bold text-ink-950">
-                  Research, Analytics &amp;{' '}
+                  Programming Foundations &amp;{' '}
                   <span className="italic font-semibold text-lime-700">
-                    Applied Studies
+                    Projects
                   </span>
                 </h2>
               </div>
               <p className="max-w-sm text-sm leading-relaxed text-ink-700">
-                Each project reflects hands-on work in machine learning, statistical data
-                analysis, and undergraduate AI research at UET Lahore.
+                A growing portfolio of programming projects, beginning with Object-Oriented
+                Programming and the Book Store Management System.
               </p>
             </motion.div>
 
@@ -327,9 +327,9 @@ export default function App() {
           </div>
         </section>
 
-        {/* ================= CREDENTIALS & HONORS ================= */}
+        {/* ================= AI INTERESTS ================= */}
         <section
-          id="credentials"
+          id="interests"
           className="relative border-t border-ink-900/[0.08] bg-canvas-100/80 backdrop-blur-[2px] px-4 sm:px-6 lg:px-8 py-24 sm:py-32"
         >
           <div className="mx-auto max-w-6xl">
@@ -341,22 +341,22 @@ export default function App() {
               className="max-w-2xl mb-14"
             >
               <p className="font-mono text-xs font-semibold uppercase tracking-[0.22em] text-lime-700">
-                03 / Honors &amp; Certifications
+                03 / Looking Ahead
               </p>
               <h2 className="mt-3 font-display text-4xl sm:text-5xl font-bold text-ink-950">
-                Academic Credentials &amp;{' '}
+                AI Learning &amp;{' '}
                 <span className="italic font-semibold text-lime-700">
-                  Recognition
+                  Interests
                 </span>
               </h2>
               <p className="mt-3 text-sm sm:text-base text-ink-700">
-                A curated record of accredited coursework, competitive distinctions, and student
-                society engagement supporting my BS Artificial Intelligence studies.
+                Artificial Intelligence and Machine Learning are future areas of study. I am
+                currently building the programming foundation needed to explore them.
               </p>
             </motion.div>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-              {CREDENTIALS.map((cred, idx) => (
+              {AI_INTERESTS.map((cred, idx) => (
                 <motion.div
                   key={cred.title}
                   initial="hidden"
@@ -384,11 +384,11 @@ export default function App() {
                   <div className="mt-6 pt-4 border-t border-ink-900/10">
                     <button
                       type="button"
-                      onClick={() => openContact(`Credential Verification: ${cred.title}`)}
+                      onClick={() => openContact(`Inquiry: ${cred.title}`)}
                       className="inline-flex items-center gap-1.5 text-xs font-bold text-ink-950 hover:text-lime-700 transition-colors"
                     >
                       <FileText className="h-3.5 w-3.5 text-lime-700" />
-                      <span>Request Verified Copy</span>
+                      <span>Learn more</span>
                       <ArrowUpRight className="h-3.5 w-3.5" />
                     </button>
                   </div>
