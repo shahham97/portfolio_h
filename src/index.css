@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #ffffff;
+    color: #141b12;
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #ffffff;
+    background-image: radial-gradient(rgba(20, 27, 18, 0.055) 1px, transparent 1px);
+    background-size: 28px 28px;
+  }
+}
+
+/* Clean minimal scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f7faf3;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(92, 150, 12, 0.45);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(63, 98, 18, 0.8);
+}
+
+/* Crisp high-contrast light editorial surfaces */
+.surface-card {
+  background: rgba(255, 255, 255, 0.93);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(20, 27, 18, 0.11);
+  box-shadow: 0 12px 32px -18px rgba(11, 15, 10, 0.12);
+}
+
+.surface-card-hover {
+  transition: border-color 0.35s ease, transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.35s ease;
+}
+
+.surface-card-hover:hover {
+  border-color: rgba(101, 163, 13, 0.65);
+  box-shadow: 0 24px 48px -20px rgba(92, 150, 12, 0.22),
+    0 4px 14px -4px rgba(11, 15, 10, 0.06);
+  transform: translateY(-4px);
+}
+
+.hairline-divider {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(20, 27, 18, 0.14) 22%,
+    rgba(132, 204, 22, 0.6) 50%,
+    rgba(20, 27, 18, 0.14) 78%,
+    transparent 100%
+  );
+}
