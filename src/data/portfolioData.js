@@ -79,24 +79,24 @@ export const PROJECTS = [
     ],
   },
   {
-    id: 'ml-research-paper',
-    category: 'Academic AI Research',
+    id: 'book-store-management',
+    category: 'Object-Oriented Programming',
     year: '2025',
     featured: true,
-    title: 'Research Paper on Applied Machine Learning',
+    title: 'Book Store Management System',
     summary:
-      'A comprehensive research paper authored by Huda Saif examining how modern machine learning paradigms transform complex engineering and real-world decision problems through data-driven inference.',
+      'An Object-Oriented Programming project for managing a bookstore’s book inventory, customer records, and everyday store operations through a clear, organized interface.',
     metrics: [
-      { label: 'Format', value: 'Technical Paper' },
-      { label: 'Domain', value: 'Applied ML' },
+      { label: 'Course', value: 'Object-Oriented Programming' },
+      { label: 'Domain', value: 'Bookstore Management' },
     ],
-    tags: ['Machine Learning', 'Feature Engineering', 'Research', 'Interpretability'],
+    tags: ['OOP', 'Bookstore Management', 'CRUD Operations', 'Software Design'],
     abstract:
-      'Authored as part of ongoing undergraduate AI scholarship at UET Lahore, this paper synthesizes classical and contemporary machine learning algorithms — comparing ensemble trees, support vector methods, and neural models across noisy real-world datasets while highlighting bias-variance trade-offs and responsible deployment.',
+      'Built using object-oriented programming principles, this system organizes core bookstore tasks into reusable components for managing books, tracking availability, maintaining customer information, and supporting routine store workflows.',
     deliverables: [
-      'Comparative taxonomy of supervised & unsupervised ML architectures',
-      'Empirical evaluation framework covering precision, recall, and generalization',
-      'Structured recommendations for deploying interpretable AI in industrial domains',
+      'Book inventory management with add, update, search, and remove operations',
+      'Customer record handling and purchase workflow support',
+      'Modular classes designed around core object-oriented programming concepts',
     ],
   },
   {
